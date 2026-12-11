@@ -10,7 +10,7 @@ extracts each image's original width and height in pixels.
 
 ## How to run the notebook
 
-1. Download `image_analytics_practice.ipynb` and open it in Jupyter.
+1. Download `image_analytics_practice_FINAL_TG.ipynb` and open it in Jupyter.
 2. Install the required packages if needed. In a notebook cell, run:
    `%pip install torch torchvision pillow pandas`
 3. Put 10 images in the same folder as the notebook. Use JPG, JPEG,
